@@ -2,6 +2,10 @@
 
 A small Windows tray app that shows the battery level of a Razer wireless mouse.
 
+![MouseBattery's menu with the DPI choices open, its tray icon and a battery reading](screenshot.png)
+
+The menu, tray icon and reading, enlarged and placed together.
+
 ## Features
 
 - Shows battery percentage and charging status in the system tray
